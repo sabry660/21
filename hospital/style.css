@@ -1,0 +1,1164 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ccced0;
+    padding: 10px;
+    position: relative;
+}
+
+nav h1{
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 5px 20px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    margin-right: 20px;
+}
+
+nav ul li{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+nav ul li a:hover{
+    color: rgb(181, 123, 123);
+}
+
+#hero{
+    height: 90vh;
+    background: url(images/hero.jpg)no-repeat top center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#hero h2{
+    color: rgb(255, 255, 255);
+    font-size: 48px;
+    font-weight: bold;
+    margin-left: 50px;
+}
+
+#hero p{
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    font-weight: 500;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+button{
+    margin-left: 50px;
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    width: 250px;
+}
+
+.book{
+    color: white;
+    background-color: #0078D7;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.book a{
+    text-decoration: none;
+    color: white;
+}
+
+.call{
+    color: #0078D7;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.book:hover, .call:hover{
+    animation: shake 0.3s ease-in-out;
+}
+
+.menu{
+    display: none;
+}
+
+#about{
+    margin-top: 45px;
+    padding: 20px 50px;
+    /* text-align: center; */
+}
+
+#about h2{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    color: black;
+    text-align: center;
+}
+
+.precise-about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.precise-about img{
+    width: 50vw;
+    border-radius: 8px;
+}
+
+.precise-about p{
+    font-size: 24px;
+    font-weight: 500;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.learn-more{
+    margin-top: 20px;
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    margin-left: 60%;
+    position: relative;
+    bottom: 140px;
+    left: 0;
+}
+
+.learn-more a{
+    text-decoration: none;
+    color: white;
+}
+
+.learn-more:hover{
+    animation: shake 0.3s ease-in-out;
+}
+
+#dept{
+    margin-top: 30px;
+    text-align: center;
+}
+
+#dept h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: black;
+}
+
+#dept>p{
+    font-size: 22px;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+.departments{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.container{
+    width: 450px;
+    height: 250px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(43, 41, 41, 0.1);
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.container img{
+    width: 80px;
+    margin-bottom: 30px;
+}
+
+.container h3{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.container p{
+    font-size: 18px;
+    color: #555555;
+}
+
+.view-dept{
+    width: 250px;
+    padding: 10px 15px;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+}
+
+.view-dept a{
+    text-decoration: none;
+    color: white;
+}
+
+@keyframes shake {
+    0%, 100% {transform: translateX(0);}
+    25% {transform: translateX(-5px);}
+    75% {transform: translateX(5px);}
+}
+
+.view-dept:hover{
+    animation: shake 0.3s ease-in-out;
+}
+
+#why-us{
+    margin-top: 40px;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+#why-us>h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: black;
+}
+
+#why-us>p{
+    font-size: 22px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.why-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.card{
+    width: 250px;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(43, 41, 41, 0.1);
+    text-align: center;
+    cursor: pointer;
+}
+
+.card>h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.card>h3{
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.card>p{
+    font-size: 18px;
+    color: #555555;
+    text-align: center;
+}
+
+footer{
+    background-color: #ccced0;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer-parts{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    gap: 20px;
+}
+
+.brand{
+    width: 400px;
+}
+
+.brand>h1{
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.brand>p{
+    font-size: 18px;
+    color: #333333;
+}
+
+.quick-links{
+    width: 400px;
+}
+
+.quick-links h3{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.quick-links ul{
+    list-style: none;
+    text-align: center;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.quick-links ul li a{
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease-in-out;
+}
+
+.quick-links ul li a:hover{
+    color: rgb(181, 123, 123);
+}
+
+.contact-info h3{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contact-info p{
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+footer>p{
+    margin-top: 40px;
+    font-size: 18px;
+    text-align: center;
+}
+
+#about-intro{
+    text-align: center;
+    margin-top: 40px;
+}
+
+#about-intro h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.about-parts{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 50px;
+}
+
+.about-parts img{
+    width: 55%;
+    border-radius: 10px;
+}
+
+.about-parts p{
+    font-size: 20px;
+    color: #333333;
+    line-height: 1.6;
+    text-align: left;
+}
+
+#mission-vision{
+    margin-top: 30px;
+    text-align: center;
+}
+
+#mission-vision h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.mission-vision-parts{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    gap: 30px;
+}
+
+.mission-vision-parts h3{
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.mission-vision-parts p{
+    font-size: 24px;
+    color: #333333;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.line{
+    width: 12px;
+    height: 300px;
+    background-color: #555555;
+    margin: 0 20px;
+    border-radius: 6px;
+}
+
+#doctors{
+    margin-top: 40px;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+#doctors h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#doctors>p{
+    font-size: 22px;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+.doctors-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.doctor-card{
+    width: 300px;
+    padding: 20px;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(32, 31, 31, 0.1);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+    will-change: transform;
+}
+
+.doctor-card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    object-fit: cover;
+}
+
+.doctor-card h3{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.doctor-card p{
+    font-size: 16px;
+    color: #333333;
+    text-align: left;
+}
+
+.doctor-card:hover{
+    transform: scale(0.97);
+    box-shadow: 0 8px 20px rgba(32, 31, 31, 0.15);
+}
+
+#department-intro{
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+}
+
+#department-intro h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#department-intro>p{
+    font-size: 22px;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+.department-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.container1{
+    width: 300px;
+    height: auto;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(43, 41, 41, 0.1);
+    cursor: pointer;
+    padding: 10px;
+}
+
+.container1 p{
+    font-size: 16px;
+    color: #333333;
+    text-align: left;
+    margin-top: 30px;
+}
+
+#detailed-dept{
+    padding: 20px 50px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+#detailed-dept h2{
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.cardio-dept, .neuro-dept, .ortho-dept{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.cardio-dept img, .neuro-dept img, .ortho-dept img{
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cardio-dept-text h3, .neuro-dept-text h3, .ortho-dept-text h3{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.cardio-dept-text p, .neuro-dept-text p, .ortho-dept-text p{
+    font-size: 20px;
+    color: #333333;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.ortho-dept{
+    flex-direction: row-reverse;
+}
+
+#book-appointment{
+    margin-top: 40px;
+    text-align: center;
+}
+
+#book-appointment h2{
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn{
+    display: inline-block;
+    width: 250px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0078D7;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 0.3s ease;
+    will-change: transform;
+}
+
+.btn:hover{
+    transform: scale(0.97);
+    box-shadow: 0 8px 20px rgba(32, 31, 31, 0.15);
+    background: #005a9e;
+}
+
+#contact-information{
+    margin-top: 40px;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+#contact-information h2{
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#contact-information>p{
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.contact-details{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.contact-item{
+    width: 250px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(32, 31, 31, 0.1);
+    cursor: pointer;
+}
+
+.contact-item h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.contact-item p{
+    font-size: 16px;
+    color: #333333;
+    padding: 0 10px 10px 10px;
+}
+
+#appointment-form{
+    margin-top: 40px;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+#appointment-form h2{
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+input, select{
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input:focus, select:focus{
+    outline: none;
+    border-color: #0078D7;
+}
+
+button.submit{
+    width: 250px;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-right: 40px;
+}
+
+button.submit:hover{
+    animation: shake 0.3s ease-in-out;
+}
+
+.popup-overlay{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-overlay.active{
+    display: flex;
+}
+
+.popup-content{
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    animation: popupSlide 0.4s ease-out;
+}
+
+@keyframes popupSlide {
+    from{
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.popup-content h2{
+    color: #0078D7;
+    margin: 15px;
+}
+
+.popup-content p{
+    color: #555;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.popup-close{
+    margin-top: 20px;
+    padding: 10px 30px;
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-right: 40px;
+}
+
+.popup-close:hover{
+    background-color: #005a9e;
+}
+
+@media screen and (max-width: 768px) {
+    nav ul{
+        display: none;
+    }
+
+    nav ul.active{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: #ccced0;
+        padding: 20px;
+        gap: 20px;
+        z-index: 100;
+    }
+
+    button.menu{
+        display: block;
+        font-size: 26px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        margin-right: 5px;
+        text-align: center;
+        z-index: 101;
+    }
+
+    nav h1{
+        font-size: 34px;
+        text-align: center;
+    }
+
+    #hero{
+        background-image: url(images/hero.jpg) no-repeat center/cover;
+        background-position: 80% center; 
+    }
+
+    #hero h2{
+        font-size: 34px;
+        text-align: center;
+        margin-right: 30px;        
+    }
+
+    #hero p{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .book, .call{
+        width: 200px;
+        font-size: 16px;
+        margin: 20px 90px;
+        cursor: pointer;
+    }
+
+    #about{
+        padding: 10px 20px;
+        margin-top: 20px;
+    }
+
+    #about h2{
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .precise-about{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .precise-about img{
+        width: 100%;
+    }
+
+    .precise-about p{
+        font-size: 16px;
+    }
+
+    .learn-more{
+        position: relative;
+        bottom: 0;
+        left: 40px;
+        top: 10px;
+        margin-left: 10%;
+        width: 150px;
+        margin-bottom: 30px;
+    }
+
+    #dept h2{
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    #dept>p{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .container{
+        width: 90%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .view-dept{
+        width: 150px;
+        font-size: 18px;
+        margin: 20px 90px;
+        margin-left: 90px;
+    }
+
+    #why-us>h2{
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    #why-us>p{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .why-cards{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .cards{
+        width: 80%;
+        height: auto;
+    }
+
+    .cards>h2{
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .cards>h3{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .cards>p{
+        font-size: 18px;
+    }
+
+    footer{
+        padding: 20px 10px;
+    }
+
+    .footer-parts{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .brand, .quick-links, .contact-info{
+        width: 100%;
+        text-align: center;
+    }
+
+    .brand h1, .quick-links h3, .contact-info h3{
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .brand p, .quick-links ul li a, .contact-info p{
+        font-size: 16px;
+        text-align: left;
+    }
+
+    footer>p{
+        font-size: 14px;
+    }
+
+    #about-intro h2{
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .about-parts{
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .about-parts img{
+        width: 100%;
+    }
+
+    .about-parts p{
+        font-size: 16px;
+        text-align: left;
+    }
+
+    #mission-vision h2{
+        font-size: 26px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .mission-vision-parts{
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .mission-vision-parts h3{
+        font-size: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .mission-vision-parts p{
+        font-size: 16px;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    .line{
+        width: 80%;
+        height: 2px;
+        text-align: center;
+        margin: 20px auto;
+        border-radius: 6px;
+    }
+
+    #doctors h2{
+        font-size: 26px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    #doctors>p{
+        font-size: 20px;
+        text-align: left;
+        margin-bottom: 30px;
+    }
+
+    .doctors-cards{
+        flex-direction: column;
+        gap: 30px;
+        padding: 0;
+    }
+
+    #department-intro h2{
+        font-size: 26px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    #department-intro>p{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .department-cards{
+        flex-direction: column;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .container1{
+        width: 80%;
+        height: auto;
+    }
+
+    .container1 p{
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    #detailed-dept h2{
+        font-size: 26px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .cardio-dept, .neuro-dept, .ortho-dept{
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .cardio-dept img, .neuro-dept img, .ortho-dept img{
+        width: 100%;
+    }
+
+    .cardio-dept-text h3, .neuro-dept-text h3, .ortho-dept-text h3{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .cardio-dept-text p, .neuro-dept-text p, .ortho-dept-text p{
+        font-size: 12px;
+        text-align: left;
+    }
+
+    #book-appointment h2{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .btn{
+        width: 200px;
+        font-size: 16px;
+        margin: 20px 90px;
+    }
+
+    #contact-information h2{
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    #contact-information>p{
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contact-details{
+        flex-direction: column;
+        gap: 20px;
+        padding: 0;
+    }
+
+    #appointment-form h2{
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    input, select{
+        width: 90%;
+    }
+
+    button.submit{
+        width: 200px;
+        font-size: 16px;
+        margin: 20px 90px;
+    }
+    .popup-overlay{
+       padding: 20px;
+   }
+
+    .popup-content{
+       max-width: 90%;
+       padding: 30px 20px;
+       border-radius: 12px;
+    }
+
+    .popup-content h2{
+       font-size: 24px;
+       margin: 10px 0;
+    }
+
+    .popup-content p{
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .popup-close{
+       width: 80%;
+       padding: 12px 20px;
+       font-size: 14px;
+       margin-right: 0;
+       margin: 15px auto;
+    }
+}

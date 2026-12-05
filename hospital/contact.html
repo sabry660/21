@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>CityCare Hospital</h1>
+        <button class="menu">&#9776</button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="contact-information">
+        <h2>Contact Us/Book An Appointment</h2>
+        <p>We’re here to help 24/7. Reach us anytime.</p>
+
+        <div class="contact-details">
+            <div class="contact-item">
+                <h3>📞 Phone</h3>
+                <p>+91 1234567890</p>
+            </div>
+            <div class="contact-item">
+                <h3>📍 Address</h3>
+                <p>CityCare Hospital, SG Highway, Ahmedabad</p>
+            </div>
+            <div class="contact-item">
+                <h3>✉️ Email</h3>
+                <p>info@citycarehospital.com</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment-form">
+        <h2>Book an Appointment</h2>
+        <form id="appointmentForm" action="#" method="post">
+            <input type="text" id="name" name="name" placeholder="Full Name" required><br>
+
+            <input type="email" id="email" name="email" placeholder="Email" required><br>
+
+            <input type="tel" id="phone" name="phone" placeholder="Phone number" required><br>
+
+            <label for="department">Select Department</label>
+            <select id="department" name="department" required>
+                <option value="">--Please choose an option--</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="pediatrics">Pediatrics</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="neurology">Neurology</option>
+                <option value="ent">ENT</option>
+            </select><br>
+
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required><br>
+
+            <button type="submit" class="submit">Submit</button>
+        </form>
+    </section>
+
+    <div id="successPopup" class="popup-overlay">
+        <div class="popup-content">
+            <h2>✅ Appointment Confirmed!</h2>
+            <p>Your appointment has been successfully booked.</p>
+            <p>We will contact you shortly to confirm the details.</p>
+            <p>Thank you for choosing CityCare Hospital!</p>
+            <button class="popup-close">Close</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-parts">
+            <div class="brand">
+                <h1>CityCare Hospital</h1>
+                <p>Caring for your health with trust, compassion, and excellence since 2010.</p>
+            </div>
+            <div class="quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#hero">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>📞 +91 1234567890</p>
+                <p>✉️ info@citycarehospital.com</p>
+                <p>📍 SG Highway, Ahmedabad, Gujarat</p>
+            </div>
+        </div>
+        <p>© 2025 CityCare Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
